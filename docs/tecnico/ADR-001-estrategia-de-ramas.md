@@ -13,7 +13,7 @@ El proyecto tiene dos tipos de trabajo que avanzan a ritmos distintos:
 1. **Narrativa:** premisa, mundo, personajes, rutas, mapa de decisiones y guion `.ink`.
 2. **Jugabilidad y mecánicas:** Unity, integración de ink, UI, arte 2D/3D, audio y builds.
 
-Mezclar ambos en una sola rama produce commits ilegibles y hace difícil revertir un cambio de mecánica sin afectar a la historia, o viceversa. La jam dura hasta el 31 de diciembre de 2026, así que la separación debe ser simple y barata de mantener.
+Mezclar ambos en una sola rama produce commits ilegibles y hace difícil revertir un cambio de mecánica sin afectar a la historia, o viceversa. El alcance es acotado y la separación debe ser simple y barata de mantener.
 
 ## Opciones consideradas
 
@@ -21,7 +21,7 @@ Mezclar ambos en una sola rama produce commits ilegibles y hace difícil reverti
 |---|---|---|
 | **A. Una sola rama `main`** | Cero overhead; todo visible de inmediato | Commits mezclados; difícil separar historia de mecánicas; revertir es arriesgado |
 | **B. `story` + `gameplay` desde `main` (elegida)** | Separación clara; merges controlados; histórico legible | Requiere sincronizar ramas y resolver conflictos en archivos compartidos |
-| **C. Git Flow completo (`develop`, `feature/*`, `release/*`, `hotfix/*`)** | Muy estructurado | Excesivo para un proyecto de jam de 4 semanas |
+| **C. Git Flow completo (`develop`, `feature/*`, `release/*`, `hotfix/*`)** | Muy estructurado | Excesivo para un proyecto de alcance corto |
 | **D. Un branch por escena** | Máxima granularidad | Demasiadas ramas; cuello de botella en integración |
 
 ## Decisión
@@ -67,4 +67,4 @@ Usar tres ramas permanentes con un modelo de **integración por hitos**:
 
 ## Alternativa de rescate
 
-Si en algún momento la separación estorba más de lo que ayuda (por ejemplo, una sesión muy corta antes del cierre), se permite trabajar en `main` con prefijos correctos y documentar la excepción en el diario local. La jam premia terminar, no la pureza del flujo.
+Si en algún momento la separación estorba más de lo que ayuda (por ejemplo, una sesión muy corta antes de una entrega), se permite trabajar en `main` con prefijos correctos y documentar la excepción en el diario local. Terminar importa más que la pureza del flujo.

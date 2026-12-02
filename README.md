@@ -1,14 +1,18 @@
 # VisualNovel
 
-Visual novel para la **Winter Visual Novel Jam 2026** (tema: invierno).
+Visual novel narrativa con **núcleo 2D** y **mecánicas 3D puntuales**.
 
-- **Estado:** base del proyecto; historia nueva por escribir.
+- **Estado:** preproducción; la historia está pendiente de definir.
 - **Motor narrativo:** ink.
-- **Presentación:** híbrido **2D/3D** — sprites y UI en 2D, personajes 3D en escenas clave.
+- **Runtime previsto:** Unity + ink; fallback web con inkjs si hiciera falta.
+- **Presentación:** visual novel 2D; el 3D se reserva para mecánicas concretas.
+- **Referencia visual:** *HOPE LEFT ME* (Astrophysics) — post-noir, frío, VHS e ilustración estilizada.
 - **Bóveda de diseño:** [`narrative/`](narrative/) (Obsidian).
 - **Rama de narrativa:** `story`.
 - **Rama de mecánicas:** `gameplay`.
-- **Jam:** https://itch.io/jam/winter-vn-jam-2026
+
+> [!note]
+> El proyecto **no** está definido por una jam concreta. Se evaluó la Winter Visual Novel Jam 2026 al principio, pero la historia, el tono y el alcance los decide el autor. La jam es contexto opcional, no requisito.
 
 ## Estructura
 
@@ -21,7 +25,7 @@ Visual novel para la **Winter Visual Novel Jam 2026** (tema: invierno).
 │  ├─ 03_Personajes/       # fichas
 │  ├─ 04_Rutas/            # escenas, rutas y finales
 │  ├─ 05_Guion/            # guion ink (fuente de verdad)
-│  ├─ 06_Referencias/      # enlaces y assets
+│  ├─ 06_Referencias/      # enlaces, análisis visual y assets
 │  ├─ 99_Plantillas/       # plantillas de Obsidian
 │  └─ _privado/            # notas locales (ignoradas por Git)
 ├─ docs/tecnico/           # ADRs y decisiones técnicas
@@ -40,7 +44,7 @@ Visual novel para la **Winter Visual Novel Jam 2026** (tema: invierno).
 Reglas:
 
 1. `story` no toca `unity/`; `gameplay` no reescribe el guion salvo la integración técnica.
-2. Commits con prefijo: `story: ...`, `gameplay: ...`, `chore: ...`, `docs: ...`.
+2. Commits con prefijo: `story: ...`, `gameplay: ...`, `docs: ...`, `chore: ...`.
 3. `main` solo recibe merges de hitos; no se trabaja directamente en ella.
 4. Sincronizar la rama de trabajo con `main` al menos una vez por semana.
 5. Los cambios en archivos compartidos (`README.md`, `.gitignore`, `docs/`) se hacen con cuidado y se explican en el commit.
@@ -63,25 +67,51 @@ La estrategia completa está en [`docs/tecnico/ADR-001-estrategia-de-ramas.md`](
 
 ## Dirección visual
 
-- **2D:** fondos, UI, sprites, efectos y elementos de escena.
-- **3D:** personajes y props en escenas concretas; cámara ortográfica fija y materiales toon/unlit.
-- **Render:** Unity URP con Universal Renderer para mezclar 2D y 3D; composición por camera stacking o RenderTexture.
-- **UI:** uGUI + TextMeshPro para velocidad de iteración.
-- **Arte:** Blender → FBX/glTF → Unity; un personaje 3D primero como prueba de pipeline.
+### Núcleo: visual novel 2D
 
-La decisión completa está en [`docs/tecnico/ADR-002-presentacion-2d-3d.md`](docs/tecnico/ADR-002-presentacion-2d-3d.md).
+- Fondos ilustrados, sprites o retratos, UI y tipografía como capa principal.
+- Paleta fría, alto contraste, grano y un filtro VHS ajustable.
+- Atmósfera post-noir / post-soviética: concreto, noche, nieve, silencio, luces duras.
+- Ritmo pausado, mucho diálogo y peso en la composición de cada plano.
+
+La referencia principal es **HOPE LEFT ME** de Astrophysics. Se toma la **sensación** (atmósfera, paleta, VHS, tipografía, ritmo), nunca assets, personajes, historia, música ni layouts concretos. Análisis completo en [`narrative/06_Referencias/Referencia visual - HOPE LEFT ME.md`](narrative/06_Referencias/Referencia%20visual%20-%20HOPE%20LEFT%20ME.md).
+
+### 3D: mecánicas puntuales
+
+El 3D no sustituye a la visual novel. Se usa para **segmentos concretos**, por ejemplo:
+
+- Una sala con varios personajes con los que se puede hablar en cualquier orden.
+- Elegir con quién hablar y continuar la historia desde cada uno.
+- Resolver una acción breve (examinar, entregar, activar) y volver al flujo principal.
+
+Reglas:
+
+- Cada mecánica 3D debe ser **acotada** y tener un **fallback 2D** si el pipeline falla.
+- La cámara 3D es fija u ortográfica, con encuadre de visual novel.
+- Los personajes 3D comparten paleta, luz y materiales con la capa 2D para que la mezcla parezca intencionada.
+- El estado relevante (quién has hablado, qué has descubierto) vuelve a ink como variables o flags.
+
+La decisión vigente está en [`docs/tecnico/ADR-003-mecanicas-3d-puntuales.md`](docs/tecnico/ADR-003-mecanicas-3d-puntuales.md). La antigua propuesta de "personajes 3D en escenas clave" queda como histórico en `ADR-002`.
+
+### Stack técnico previsto
+
+- **Motor:** Unity con URP.
+- **UI:** uGUI + TextMeshPro.
+- **3D:** Blender → FBX/glTF → Unity; low-poly o stylized, cámara fija, animación mínima.
+- **Narrativa:** ink como fuente de verdad; integración con `ink-unity-integration`.
+- **Fallback:** build web con `inkjs` si Unity no llega.
 
 ## Estado y siguientes pasos
 
 - [x] Estructura base de la bóveda.
 - [x] Índice, mapa de decisiones y plantillas.
 - [x] Esqueleto ink neutro y compilable.
-- [x] Estrategia de ramas y dirección 2D/3D documentadas.
-- [ ] Premisa nueva.
-- [ ] Fichas de personajes.
-- [ ] Slice vertical de 5 minutos.
-- [ ] Página de itch.io con captura.
-- [ ] Build publicada.
+- [x] Estrategia de ramas y documentación técnica.
+- [x] Referencia visual analizada.
+- [ ] Premisa, mundo y personajes (los define el autor).
+- [ ] Slice narrativo jugable.
+- [ ] Prototipo de mecánica 3D acotada.
+- [ ] Build publicable.
 
 ## Convenciones
 
@@ -91,3 +121,4 @@ La decisión completa está en [`docs/tecnico/ADR-002-presentacion-2d-3d.md`](do
 - No subir binarios grandes sin evaluar Git LFS.
 - Los archivos `.obsidian/workspace.json` y `graph.json` no se versionan.
 - Para este proyecto, **Git es la fuente de verdad**. Si usas Obsidian Sync, evita sincronizar la misma bóveda por dos vías sin una estrategia clara de conflictos.
+- Las referencias visuales son inspiración, no plantillas para copiar.

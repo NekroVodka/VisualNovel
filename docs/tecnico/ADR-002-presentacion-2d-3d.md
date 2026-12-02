@@ -1,14 +1,17 @@
 ---
 tipo: adr
-estado: aceptada
+estado: superada
 actualizado: 2026-12-02
 ---
 
-# ADR-002: Presentación híbrida 2D/3D
+# ADR-002: Presentación híbrida 2D/3D (histórico)
+
+> [!warning] Decisión superada
+> Esta ADR se conserva como histórico. La dirección vigente está en [ADR-003](ADR-003-mecanicas-3d-puntuales.md): el núcleo es una visual novel 2D y el 3D se limita a mecánicas puntuales.
 
 ## Contexto
 
-El juego tendrá **sprites 2D** para la mayor parte de la presentación y **personajes 3D** en algunas escenas u otros elementos. El reto es mezclar ambos estilos sin que el pipeline de arte se coma el tiempo de la jam (cierre: 31 de diciembre de 2026).
+El juego tendrá **sprites 2D** para la mayor parte de la presentación y **personajes 3D** en algunas escenas u otros elementos. El reto es mezclar ambos estilos sin que el pipeline de arte se coma el tiempo disponible.
 
 Requisitos derivados del objetivo:
 

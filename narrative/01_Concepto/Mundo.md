@@ -18,13 +18,17 @@ actualizado: 2026-12-02
 
 `TODO: tres adjetivos para la sensación general.`
 
+## Referencia visual
+
+[[Referencia visual - HOPE LEFT ME]] — post-noir, frío, concreto, alto contraste, grano y VHS. Es una referencia de **sensación**, no un molde de argumento.
+
 ## Motivos visuales
 
-`TODO: nieve, ventanas, luces, abrigos, huellas, hielo, chimeneas...`
+`TODO: objetos, espacios, luces, materiales o colores que se repitan.`
 
 ## Sonido
 
-`TODO: viento, silencio, pasos en la nieve, fuego, música.`
+`TODO: ambiente, silencio, pasos, máquinas, música.`
 
 ## Lo que el jugador nunca ve
 

@@ -11,26 +11,21 @@ actualizado: 2026-12-02
 
 ## Logline
 
-`TODO: una frase con protagonista + conflicto + invierno + decisión.`
+`TODO: una frase con protagonista + conflicto + decisión.`
 
-Ejemplo de estructura: *Una persona que [situación] debe elegir entre [opción A] y [opción B] durante [evento invernal], sabiendo que [consecuencia].*
+Estructura orientativa: *Una persona que [situación] debe elegir entre [opción A] y [opción B], sabiendo que [consecuencia].*
 
-## Tema: invierno
+## Tema y atmósfera
 
-`TODO: ¿qué significa el invierno en esta historia?`
+`TODO: ¿de qué habla la historia y qué sensación debe dejar?`
 
-Ideas para explorar:
-
-- Frío exterior vs. calor humano.
-- Aislamiento y hospitalidad.
-- Espera, duelo o renacimiento.
-- Algo que se esconde bajo la nieve.
+La dirección visual de referencia es [[Referencia visual - HOPE LEFT ME]]: atmósfera fría, post-noir, concreto, grano y VHS. La historia no tiene que ser de invierno ni copiar esa obra; la referencia orienta la **sensación**, no el argumento.
 
 ## Tono y género
 
 - **Tono:** `TODO`
 - **Género:** `TODO`
-- **Duración objetivo:** 10–20 minutos.
+- **Duración objetivo:** por definir; primer slice de 5–10 minutos.
 - **Público:** `TODO`
 
 ## Conflicto central
@@ -59,8 +54,9 @@ Ideas para explorar:
 - [ ] La logline cabe en una frase.
 - [ ] El conflicto se entiende sin explicar el mundo.
 - [ ] Cada final responde a una decisión distinta.
-- [ ] El invierno no es solo decorado: afecta a la historia.
-- [ ] Se puede jugar en 10–20 minutos.
+- [ ] El tema y la atmósfera afectan a la historia, no solo al decorado.
+- [ ] La historia se puede jugar en la duración objetivo.
+- [ ] La referencia visual se usa como inspiración, no como copia.
 
 ## Notas
 

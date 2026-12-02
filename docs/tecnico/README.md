@@ -11,10 +11,11 @@ Decisiones técnicas versionadas del proyecto. Cada decisión importante se regi
 | ADR | Tema | Estado |
 |---|---|---|
 | [ADR-001](ADR-001-estrategia-de-ramas.md) | Estrategia de ramas Git | Aceptada |
-| [ADR-002](ADR-002-presentacion-2d-3d.md) | Presentación híbrida 2D/3D | Aceptada |
+| [ADR-002](ADR-002-presentacion-2d-3d.md) | Presentación híbrida 2D/3D | Superada por ADR-003 |
+| [ADR-003](ADR-003-mecanicas-3d-puntuales.md) | 3D para mecánicas puntuales | Aceptada |
 
 ## Convención
 
-- Un ADR no se edita sin más: si una decisión cambia, se escribe un ADR nuevo que la reemplaza y se marca el anterior como *superado*.
+- Un ADR no se reescribe sin más: si una decisión cambia, se escribe un ADR nuevo que la reemplaza y se marca el anterior como *superado*.
 - Los ADRs viven en `docs/tecnico/` y se versionan en todas las ramas.
 - Las notas de diseño y el diario local no sustituyen a estos documentos.

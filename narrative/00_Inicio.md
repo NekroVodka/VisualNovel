@@ -7,21 +7,23 @@ actualizado: 2026-12-02
 # VisualNovel — Inicio
 
 > [!info] Proyecto
-> Visual novel para la **Winter Visual Novel Jam 2026**.
-> **Tema:** invierno.
-> **Estado:** base creada; historia nueva por escribir.
+> Visual novel narrativa con **núcleo 2D** y **mecánicas 3D puntuales**.
+> **Estado:** base creada; historia pendiente de definir por el autor.
 > **Rama de narrativa:** `story`.
-> **Fecha límite:** 31 de diciembre de 2026 (confirmar zona horaria en itch.io).
+> **Referencia visual:** [[Referencia visual - HOPE LEFT ME]].
+
+> [!note] Contexto
+> El proyecto **no** está atado a una jam concreta. Se evaluó la Winter Visual Novel Jam 2026 al inicio, pero el tono, la historia y el alcance los decide el autor. La jam es una opción, no el marco del proyecto.
 
 ## Empezar aquí
 
 - [[Premisa]] — la historia en una frase.
 - [[Mundo]] — lugar, reglas y atmósfera.
-- [[Alcance]] — qué entra y qué no entra en la jam.
+- [[Alcance]] — qué entra y qué no entra.
 - [[MapaDecisiones.canvas|Mapa de decisiones]] — el árbol visual.
 - [[Protagonista]] y [[Antagonista]] — fichas base.
 - [[Estado de escenas]] — seguimiento de rutas y finales.
-- [[Referencias]] — enlaces, tutoriales y assets.
+- [[Referencias]] — enlaces, referencia visual y assets.
 
 ## Cómo usar esta bóveda
 
@@ -34,7 +36,7 @@ actualizado: 2026-12-02
 ## Flujo de trabajo
 
 ```text
-Idea → Premisa → Mapa de decisiones → Ficha de escena → Guion ink → Prueba en Inky → Build
+Idea → Premisa → Mapa de decisiones → Ficha de escena → Guion ink → Prueba en Inky → Mecánica 3D puntual → Build
 ```
 
 1. Completa [[Premisa]] y [[Alcance]].
@@ -42,33 +44,34 @@ Idea → Premisa → Mapa de decisiones → Ficha de escena → Guion ink → Pr
 3. Rellena las notas de [[01_Inicio]], [[02_Decision_Principal]], rutas y finales.
 4. Escribe el guion en `05_Guion/main.ink`.
 5. Prueba en Inky y actualiza [[Estado de escenas]].
-6. Solo cuando la historia funcione, decide Unity o web.
+6. Solo cuando la historia funcione, integra la mecánica 3D acotada y decide el runtime final.
 
 ## Estado del proyecto
 
 | Área | Estado | Nota |
 |---|---|---|
-| Concepto | Borrador | [[Premisa]], [[Mundo]] |
+| Concepto | Pendiente | [[Premisa]], [[Mundo]] |
 | Alcance | Activo | [[Alcance]] |
 | Mapa | Base creada | [[MapaDecisiones.canvas]] |
 | Personajes | Pendiente | [[Protagonista]], [[Antagonista]] |
 | Rutas | Pendiente | [[Estado de escenas]] |
 | Guion ink | Esqueleto neutro | `05_Guion/main.ink` |
-| Presentación | Decidida | Híbrido 2D/3D: sprites 2D + personajes 3D |
-| Publicación | Pendiente | itch.io |
+| Presentación | Decidida | Núcleo 2D + mecánicas 3D puntuales |
+| Referencia visual | Analizada | [[Referencia visual - HOPE LEFT ME]] |
+| Publicación | Pendiente | Plataforma por decidir |
 
-## Reglas de la jam
+## Principios del proyecto
 
-- La historia debe encajar con el tema **invierno**.
-- Debe ser una **visual novel**.
-- Se aceptan demos y proyectos en progreso.
-- Nada de sexo explícito, gore extremo ni contenido de odio.
-- **Al menos 1 captura de pantalla** en la página de itch.io.
-- Sin rankings ni jueces: el objetivo es terminar y publicar.
+- **La historia manda.** No se escribe para rellenar una estructura; la estructura se adapta a la historia.
+- **Núcleo 2D.** La experiencia principal es una visual novel: ilustración, UI, tipografía y ritmo.
+- **3D con propósito.** El 3D solo entra si aporta una mecánica concreta, como una sala con varios personajes con los que hablar.
+- **Todo tiene fallback.** Si una mecánica 3D no llega, la historia debe poder seguir en 2D.
+- **Referencia, no copia.** *HOPE LEFT ME* marca atmósfera y sensación; no se reutilizan assets, personajes, historia, música ni layouts.
+- **Git es la fuente de verdad.** Las notas de Obsidian son diseño; el `.ink` es el guion ejecutable.
 
 ## Siguiente paso
 
-Escribir la **premisa nueva** en [[Premisa]]: una frase clara, conflicto y 3 finales. Después ajustar el mapa y convertir el esqueleto neutro en un slice de 5 minutos en `05_Guion/main.ink`.
+El autor define la **premisa nueva**: mundo, protagonista, conflicto, tono, decisiones y finales. Después se rellena [[Premisa]], se ajusta el mapa y se convierte el esqueleto neutro en un slice jugable en `05_Guion/main.ink`.
 
-> [!note] Historia nueva
-> La historia de ejemplo anterior fue eliminada. Todo el contenido narrativo de esta bóveda es ahora un scaffold neutro; la historia real se escribe en la rama `story`.
+> [!note] Historia
+> La historia de ejemplo anterior fue eliminada. Todo el contenido narrativo de esta bóveda es un scaffold neutro; la historia real se escribe en la rama `story` a partir de la premisa del autor.

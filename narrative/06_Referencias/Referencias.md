@@ -19,10 +19,14 @@ actualizado: 2026-12-02
 - [Learning Ink + Unity](https://videlais.github.io/learning-ink-unity/)
 - [Making a Visual Novel with Unity + Ink](https://web.archive.org/web/20240105223717/https://klaudiabronowicka.com/blog/making-a-visual-novel-with-unity-1/)
 
-## Jam
+## Referencia visual principal
 
-- [Winter Visual Novel Jam 2026](https://itch.io/jam/winter-vn-jam-2026)
-- [FAQ de la jam](https://itch.io/jam/winter-vn-jam-2026/topic/7270773/frequently-asked-questions)
+- [[Referencia visual - HOPE LEFT ME]] — análisis de la dirección visual (post-noir, frío, VHS, ilustración estilizada).
+- [HOPE LEFT ME en Steam](https://store.steampowered.com/app/2268470/HOPE_LEFT_ME/) — ficha del juego.
+- [HOPE LEFT ME Soundtrack](https://store.steampowered.com/app/2268490/HOPE_LEFT_ME_Soundtrack/) — referencia de ambiente sonoro.
+
+> [!note]
+> La referencia marca **sensación**, no contenido. No se copian assets, personajes, historia, música ni layouts.
 
 ## Assets y licencias
 
@@ -31,7 +35,7 @@ actualizado: 2026-12-02
 | `TODO` | `TODO` | `TODO` | `TODO` |
 
 > [!warning]
-> Anota siempre la licencia y la fuente de cada asset. Especialmente si la jam permite proyectos en progreso y el repo se publica.
+> Anota siempre la licencia y la fuente de cada asset, tanto si el repo se publica como si no.
 
 ## Inspiración
 
