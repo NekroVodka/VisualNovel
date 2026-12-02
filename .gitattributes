@@ -1,0 +1,29 @@
+* text=auto
+
+# Texto del proyecto
+*.md text eol=lf
+*.ink text eol=lf
+*.json text eol=lf
+*.canvas text eol=lf
+*.cs text eol=lf
+*.asmdef text eol=lf
+
+# Unity (YAML de texto)
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.meta text eol=lf
+
+# Binarios
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.psd binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.ttf binary
+*.otf binary
+*.fbx binary
+*.blend binary

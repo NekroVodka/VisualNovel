@@ -1,0 +1,60 @@
+# ============================================================
+# VisualNovel - reglas de Git
+# ============================================================
+
+# --- Obsidian: estado local / volátil ---
+# La configuración útil (app.json, appearance.json, core-plugins.json,
+# community-plugins.json) sí puede versionarse. Lo que cambia solo por abrir
+# la bóveda o por máquina se ignora.
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/graph.json
+**/.obsidian/cache
+**/.obsidian/.trash/
+**/.obsidian/plugins/*/data.json
+**/.obsidian/plugins/*/workspace.json
+
+# --- Notas privadas dentro de la bóveda ---
+# Si quieres ideas que no se suban a GitHub, guárdalas aquí.
+**/_privado/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Unity ---
+# Se activan solas cuando exista el proyecto Unity.
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+*.app
+sysinfo.txt
+
+# --- Editores / IDE ---
+.vs/
+.idea/
+*.tmp
+*.log
