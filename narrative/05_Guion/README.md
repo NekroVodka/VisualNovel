@@ -26,10 +26,10 @@
 
 ## Flujo de trabajo
 
-1. Actualiza la nota de la escena en `04_Rutas/`.
+1. Actualiza la nota de la escena en `04_Narrativa/`.
 2. Escribe el nudo en `main.ink`.
 3. Prueba todas las opciones en Inky.
-4. Actualiza `04_Rutas/Estado de escenas.md`.
+4. Actualiza `04_Narrativa/Estado de escenas.md`.
 5. Si el texto se cierra, cambia el estado a `Escrito` y luego a `Probado`.
 6. La sección de producción correspondiente está en [[Secciones]].
 

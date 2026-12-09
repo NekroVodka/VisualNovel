@@ -1,0 +1,140 @@
+{
+  "nodes": [
+    {
+      "id": "a100000000000001",
+      "type": "file",
+      "file": "04_Narrativa/01_Inicio.md",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 220,
+      "color": "4"
+    },
+    {
+      "id": "a100000000000002",
+      "type": "file",
+      "file": "04_Narrativa/02_Decision_Principal.md",
+      "x": 400,
+      "y": 0,
+      "width": 340,
+      "height": 240,
+      "color": "3"
+    },
+    {
+      "id": "a100000000000003",
+      "type": "file",
+      "file": "04_Narrativa/03_Ruta_A.md",
+      "x": 820,
+      "y": -260,
+      "width": 320,
+      "height": 220,
+      "color": "5"
+    },
+    {
+      "id": "a100000000000004",
+      "type": "file",
+      "file": "04_Narrativa/03_Ruta_B.md",
+      "x": 820,
+      "y": 220,
+      "width": 320,
+      "height": 220,
+      "color": "6"
+    },
+    {
+      "id": "a100000000000005",
+      "type": "file",
+      "file": "04_Narrativa/04_Final_A.md",
+      "x": 1240,
+      "y": -380,
+      "width": 300,
+      "height": 200,
+      "color": "4"
+    },
+    {
+      "id": "a100000000000006",
+      "type": "file",
+      "file": "04_Narrativa/04_Final_C.md",
+      "x": 1240,
+      "y": -100,
+      "width": 300,
+      "height": 200,
+      "color": "2"
+    },
+    {
+      "id": "a100000000000007",
+      "type": "file",
+      "file": "04_Narrativa/04_Final_B.md",
+      "x": 1240,
+      "y": 220,
+      "width": 300,
+      "height": 200,
+      "color": "1"
+    },
+    {
+      "id": "a100000000000008",
+      "type": "text",
+      "text": "**Leyenda**\n\n- Verde: inicio / final A\n- Amarillo: decisión\n- Azul: ruta A\n- Morado: ruta B\n- Naranja: final C\n- Rojo: final B\n\nCada tarjeta es la nota real: haz clic para abrirla.\n\nEl color es una ayuda visual; no define el tono. El mapa se completará en la rama `story`.",
+      "x": 0,
+      "y": 280,
+      "width": 360,
+      "height": 200,
+      "color": "2"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e100000000000001",
+      "fromNode": "a100000000000001",
+      "fromSide": "right",
+      "toNode": "a100000000000002",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "inicio"
+    },
+    {
+      "id": "e100000000000002",
+      "fromNode": "a100000000000002",
+      "fromSide": "right",
+      "toNode": "a100000000000003",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Opción A"
+    },
+    {
+      "id": "e100000000000003",
+      "fromNode": "a100000000000002",
+      "fromSide": "right",
+      "toNode": "a100000000000004",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Opción B"
+    },
+    {
+      "id": "e100000000000004",
+      "fromNode": "a100000000000003",
+      "fromSide": "right",
+      "toNode": "a100000000000005",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Camino A1"
+    },
+    {
+      "id": "e100000000000005",
+      "fromNode": "a100000000000003",
+      "fromSide": "right",
+      "toNode": "a100000000000006",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Camino A2"
+    },
+    {
+      "id": "e100000000000006",
+      "fromNode": "a100000000000004",
+      "fromSide": "right",
+      "toNode": "a100000000000007",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Final B"
+    }
+  ]
+}

@@ -22,9 +22,8 @@ Visual novel narrativa con **núcleo 2D** y un **hub 3D recurrente** para conver
 ├─ narrative/              # bóveda Obsidian + prototipo narrativo
 │  ├─ 00_Inicio.md         # índice y estado del proyecto
 │  ├─ 01_Concepto/         # premisa, mundo, alcance
-│  ├─ 02_Mapa/             # mapa de decisiones (.canvas)
 │  ├─ 03_Personajes/       # fichas
-│  ├─ 04_Rutas/            # escenas, rutas y finales
+│  ├─ 04_Narrativa/        # escenas, rutas, finales y mapa de decisiones
 │  ├─ 05_Guion/            # guion ink (fuente de verdad)
 │  ├─ 06_Referencias/      # enlaces, atmósfera e identidad
 │  ├─ 07_Produccion/       # secciones y criterios de parada
