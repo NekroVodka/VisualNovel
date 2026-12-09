@@ -111,6 +111,10 @@ El juego completo se diseña antes de producir. La producción se divide en secc
 
 Ver [`narrative/07_Produccion/Secciones.md`](narrative/07_Produccion/Secciones.md).
 
+## Retomar el proyecto
+
+Para continuar sin el historial de conversación ni el diario local, empieza por [`docs/traspaso.md`](docs/traspaso.md): estado, decisiones cerradas, material descartado, preguntas abiertas y próximo paso.
+
 ## Estado y siguientes pasos
 
 - [x] Estructura base de la bóveda.
