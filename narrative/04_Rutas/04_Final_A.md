@@ -1,11 +1,8 @@
----
-tipo: final
-estado: pendiente
-tono: ""
-ink: "main.ink#final_a"
----
-
 # Final A
+
+**Estado:** pendiente
+
+**Nodo ink:** main.ink#final_a
 
 ## Condición
 

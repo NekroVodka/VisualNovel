@@ -1,12 +1,13 @@
 # VisualNovel
 
-Visual novel narrativa con **núcleo 2D** y **mecánicas 3D puntuales**.
+Visual novel narrativa con **núcleo 2D** y un **hub 3D recurrente** para conversaciones y exploración. La forma final del hub está pendiente de cerrar.
 
 - **Estado:** preproducción; la historia está pendiente de definir.
 - **Motor narrativo:** ink.
 - **Runtime previsto:** Unity + ink; fallback web con inkjs si hiciera falta.
-- **Presentación:** visual novel 2D; el 3D se reserva para mecánicas concretas.
+- **Presentación:** visual novel 2D; hub 3D acotado y recurrente (forma provisional).
 - **Referencia visual:** *HOPE LEFT ME* (Astrophysics) — post-noir, frío, VHS e ilustración estilizada.
+- **Identidad:** [Visual Kei](narrative/06_Referencias/Visual%20Kei.md) como capa para personajes y escenas concretas, no como dirección global.
 - **Bóveda de diseño:** [`narrative/`](narrative/) (Obsidian).
 - **Rama de narrativa:** `story`.
 - **Rama de mecánicas:** `gameplay`.
@@ -25,7 +26,8 @@ Visual novel narrativa con **núcleo 2D** y **mecánicas 3D puntuales**.
 │  ├─ 03_Personajes/       # fichas
 │  ├─ 04_Rutas/            # escenas, rutas y finales
 │  ├─ 05_Guion/            # guion ink (fuente de verdad)
-│  ├─ 06_Referencias/      # enlaces, análisis visual y assets
+│  ├─ 06_Referencias/      # enlaces, atmósfera e identidad
+│  ├─ 07_Produccion/       # secciones y criterios de parada
 │  ├─ 99_Plantillas/       # plantillas de Obsidian
 │  └─ _privado/            # notas locales (ignoradas por Git)
 ├─ docs/tecnico/           # ADRs y decisiones técnicas
@@ -76,22 +78,25 @@ La estrategia completa está en [`docs/tecnico/ADR-001-estrategia-de-ramas.md`](
 
 La referencia principal es **HOPE LEFT ME** de Astrophysics. Se toma la **sensación** (atmósfera, paleta, VHS, tipografía, ritmo), nunca assets, personajes, historia, música ni layouts concretos. Análisis completo en [`narrative/06_Referencias/Referencia visual - HOPE LEFT ME.md`](narrative/06_Referencias/Referencia%20visual%20-%20HOPE%20LEFT%20ME.md).
 
-### 3D: mecánicas puntuales
+### 3D: hub recurrente (provisional)
 
-El 3D no sustituye a la visual novel. Se usa para **segmentos concretos**, por ejemplo:
+El 3D no sustituye a la visual novel. Se usa para un **hub social recurrente**:
 
-- Una sala con varios personajes con los que se puede hablar en cualquier orden.
-- Elegir con quién hablar y continuar la historia desde cada uno.
-- Resolver una acción breve (examinar, entregar, activar) y volver al flujo principal.
+- Varias salas o plantas con personajes con los que hablar en cualquier orden.
+- Exploración breve, pistas opcionales y decisiones de a quién dedicar tiempo.
+- Presión por oportunidades: hablar con alguien puede cerrar otra conversación.
+- Volver a la VN con el estado actualizado.
+
+La forma final —número de plantas, movimiento libre, cámara, modelos— está pendiente de cerrar. La decisión vigente es provisional y se documentará en una ADR-004 cuando el hub esté definido.
 
 Reglas:
 
-- Cada mecánica 3D debe ser **acotada** y tener un **fallback 2D** si el pipeline falla.
+- Cada parte del hub debe ser **acotada** y tener un **fallback 2D** si el pipeline falla.
 - La cámara 3D es fija u ortográfica, con encuadre de visual novel.
 - Los personajes 3D comparten paleta, luz y materiales con la capa 2D para que la mezcla parezca intencionada.
 - El estado relevante (quién has hablado, qué has descubierto) vuelve a ink como variables o flags.
 
-La decisión vigente está en [`docs/tecnico/ADR-003-mecanicas-3d-puntuales.md`](docs/tecnico/ADR-003-mecanicas-3d-puntuales.md). La antigua propuesta de "personajes 3D en escenas clave" queda como histórico en `ADR-002`.
+La decisión base sigue en [`docs/tecnico/ADR-003-mecanicas-3d-puntuales.md`](docs/tecnico/ADR-003-mecanicas-3d-puntuales.md), marcada como provisional. La antigua propuesta de "personajes 3D en escenas clave" queda como histórico en `ADR-002`.
 
 ### Stack técnico previsto
 
@@ -101,23 +106,32 @@ La decisión vigente está en [`docs/tecnico/ADR-003-mecanicas-3d-puntuales.md`]
 - **Narrativa:** ink como fuente de verdad; integración con `ink-unity-integration`.
 - **Fallback:** build web con `inkjs` si Unity no llega.
 
+## Producción
+
+El juego completo se diseña antes de producir. La producción se divide en secciones: hitos con objetivo, entregable y criterio de parada. Se puede parar después de cualquiera dejando una build estable y el diseño completo documentado.
+
+Ver [`narrative/07_Produccion/Secciones.md`](narrative/07_Produccion/Secciones.md).
+
 ## Estado y siguientes pasos
 
 - [x] Estructura base de la bóveda.
 - [x] Índice, mapa de decisiones y plantillas.
 - [x] Esqueleto ink neutro y compilable.
 - [x] Estrategia de ramas y documentación técnica.
-- [x] Referencia visual analizada.
+- [x] Referencia visual y Visual Kei analizados.
+- [x] Criterio de referencias y secciones de producción.
 - [ ] Premisa, mundo y personajes (los define el autor).
-- [ ] Slice narrativo jugable.
-- [ ] Prototipo de mecánica 3D acotada.
-- [ ] Build publicable.
+- [ ] S0: diseño completo.
+- [ ] S1: prototipo narrativo de 15–20 min.
+- [ ] S2: hub 3D mínimo.
+- [ ] S3: slice vertical.
+- [ ] S4–S5: juego completo y cierre.
 
 ## Convenciones
 
 - El guion ejecutable vive en `narrative/05_Guion/*.ink`.
 - Las notas de Obsidian son diseño y contexto; no duplicar el diálogo completo.
-- Una nota por escena, ruta o final, con propiedades `tipo`, `estado` y `ruta`.
+- Una nota por cosa, con el estado visible en el texto. Sin frontmatter ni propiedades.
 - No subir binarios grandes sin evaluar Git LFS.
 - Los archivos `.obsidian/workspace.json` y `graph.json` no se versionan.
 - Para este proyecto, **Git es la fuente de verdad**. Si usas Obsidian Sync, evita sincronizar la misma bóveda por dos vías sin una estrategia clara de conflictos.

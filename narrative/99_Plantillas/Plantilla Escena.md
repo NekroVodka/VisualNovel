@@ -1,12 +1,10 @@
----
-tipo: escena
-estado: pendiente
-ruta: 
-personajes: []
-ink: ""
----
-
 # {{title}}
+
+**Estado:** pendiente
+
+**Ruta:**
+
+**Nodo ink:**
 
 ## Objetivo
 

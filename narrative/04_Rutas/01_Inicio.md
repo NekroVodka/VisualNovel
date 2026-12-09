@@ -1,12 +1,10 @@
----
-tipo: escena
-estado: pendiente
-ruta: comun
-personajes: []
-ink: "main.ink#inicio"
----
-
 # Inicio
+
+**Estado:** pendiente
+
+**Ruta:** común
+
+**Nodo ink:** main.ink#inicio
 
 ## Objetivo
 

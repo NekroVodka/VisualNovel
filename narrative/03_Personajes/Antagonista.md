@@ -1,11 +1,6 @@
----
-tipo: personaje
-estado: borrador
-rol: antagonista
-actualizado: 2026-12-02
----
-
 # Antagonista
+
+**Estado:** borrador
 
 > [!note]
 > El antagonista no tiene por qué ser una persona: puede ser una fuerza, una tormenta, una tradición o una decisión del pasado.

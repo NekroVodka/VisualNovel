@@ -12,7 +12,7 @@ Decisiones técnicas versionadas del proyecto. Cada decisión importante se regi
 |---|---|---|
 | [ADR-001](ADR-001-estrategia-de-ramas.md) | Estrategia de ramas Git | Aceptada |
 | [ADR-002](ADR-002-presentacion-2d-3d.md) | Presentación híbrida 2D/3D | Superada por ADR-003 |
-| [ADR-003](ADR-003-mecanicas-3d-puntuales.md) | 3D para mecánicas puntuales | Aceptada |
+| [ADR-003](ADR-003-mecanicas-3d-puntuales.md) | 3D para mecánicas puntuales | Provisional (hub en revisión) |
 
 ## Convención
 

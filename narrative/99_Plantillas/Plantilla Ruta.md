@@ -1,12 +1,10 @@
----
-tipo: ruta
-estado: pendiente
-ruta: 
-final: 
-ink: ""
----
-
 # {{title}}
+
+**Estado:** pendiente
+
+**Final:**
+
+**Nodo ink:**
 
 ## Situación
 

@@ -1,11 +1,6 @@
----
-tipo: personaje
-estado: borrador
-rol: protagonista
-actualizado: 2026-12-02
----
-
 # Protagonista
+
+**Estado:** borrador
 
 ## Identidad
 

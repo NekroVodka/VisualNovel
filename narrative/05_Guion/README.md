@@ -1,9 +1,6 @@
----
-tipo: documentacion
-estado: activo
----
-
 # Guion ink
+
+**Estado:** activo
 
 ## Archivo principal
 
@@ -34,6 +31,7 @@ estado: activo
 3. Prueba todas las opciones en Inky.
 4. Actualiza `04_Rutas/Estado de escenas.md`.
 5. Si el texto se cierra, cambia el estado a `Escrito` y luego a `Probado`.
+6. La sección de producción correspondiente está en [[Secciones]].
 
 ## Integración futura con Unity
 
@@ -44,4 +42,4 @@ estado: activo
 
 ## Alternativa web
 
-Si Unity no llega a tiempo, se puede usar `inkjs` para publicar el mismo guion en el navegador. El `.ink` no cambia; solo cambia el runtime.
+Si Unity no es viable, se puede usar `inkjs` para publicar el mismo guion en el navegador. El `.ink` no cambia; solo cambia el runtime.

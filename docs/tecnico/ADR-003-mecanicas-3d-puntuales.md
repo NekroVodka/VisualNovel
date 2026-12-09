@@ -1,10 +1,13 @@
 ---
 tipo: adr
-estado: aceptada
-actualizado: 2026-12-02
+estado: provisional
+actualizado: 2026-12-09
 ---
 
 # ADR-003: 3D para mecánicas puntuales
+
+> [!warning] Decisión provisional
+> La dirección elegida es un **hub 3D recurrente**, no una sala aislada. Esta ADR sigue siendo válida en lo esencial —núcleo 2D, 3D acotado, fallback y estado compartido—, pero el alcance del hub está en revisión. La forma final se documentará en una ADR-004 cuando el diseño del hub esté cerrado.
 
 ## Contexto
 
@@ -28,7 +31,7 @@ La decisión anterior era demasiado amplia y podía convertir el 3D en un segund
 
 ## Decisión
 
-El proyecto es una **visual novel 2D** con **segmentos 3D acotados**.
+El proyecto es una **visual novel 2D** con **segmentos 3D acotados**. La forma concreta —una sala puntual o un hub recurrente— se decide en la ADR-004.
 
 ### Qué significa en la práctica
 

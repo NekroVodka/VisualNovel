@@ -1,10 +1,6 @@
----
-tipo: concepto
-estado: borrador
-actualizado: 2026-12-02
----
-
 # Mundo
+
+**Estado:** borrador
 
 ## Época y lugar
 

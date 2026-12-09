@@ -1,12 +1,12 @@
----
-tipo: ruta
-estado: pendiente
-ruta: A
-final: "A / C"
-ink: "main.ink#ruta_a"
----
-
 # Ruta A
+
+**Estado:** pendiente
+
+**Ruta:** A
+
+**Final:** A / C
+
+**Nodo ink:** main.ink#ruta_a
 
 ## Situación
 

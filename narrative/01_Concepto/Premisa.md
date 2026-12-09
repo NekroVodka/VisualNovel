@@ -1,10 +1,6 @@
----
-tipo: concepto
-estado: borrador
-actualizado: 2026-12-02
----
-
 # Premisa
+
+**Estado:** borrador
 
 > [!tip] Regla
 > Si no puedes resumir la historia en una frase, todavía no está lista.
@@ -25,7 +21,7 @@ La dirección visual de referencia es [[Referencia visual - HOPE LEFT ME]]: atm�
 
 - **Tono:** `TODO`
 - **Género:** `TODO`
-- **Duración objetivo:** por definir; primer slice de 5–10 minutos.
+- **Duración objetivo:** hipótesis de ~2 h; primer slice de 15–20 minutos.
 - **Público:** `TODO`
 
 ## Conflicto central

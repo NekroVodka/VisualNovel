@@ -1,10 +1,6 @@
----
-tipo: produccion
-estado: activo
-actualizado: 2026-12-02
----
-
 # Estado de escenas
+
+**Estado:** activo
 
 | Escena | Tipo | Estado | Nodo ink | Notas |
 |---|---|---|---|---|
@@ -32,5 +28,5 @@ actualizado: 2026-12-02
 
 ## Notas
 
-- Esta tabla es deliberadamente simple. Si el proyecto crece, se puede migrar a **Bases** de Obsidian usando las propiedades `tipo` y `estado`.
+- Esta tabla es manual. No se usa Bases ni frontmatter por ahora.
 - La historia nueva se escribe en la rama `story`. `main` solo contiene el scaffold.

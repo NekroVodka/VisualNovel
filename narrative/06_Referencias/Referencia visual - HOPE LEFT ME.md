@@ -1,10 +1,6 @@
----
-tipo: referencia
-estado: activo
-actualizado: 2026-12-02
----
-
 # Referencia visual — HOPE LEFT ME
+
+**Estado:** activo
 
 > [!info] Ficha
 > **Obra:** *HOPE LEFT ME*.

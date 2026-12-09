@@ -1,10 +1,6 @@
----
-tipo: referencia
-estado: activo
-actualizado: 2026-12-02
----
-
 # Referencias
+
+**Estado:** activo.
 
 ## Herramientas
 
@@ -32,19 +28,19 @@ actualizado: 2026-12-02
 
 - [[Visual Kei]] — movimiento estético japonés: identidad como representación, maquillaje, vestuario teatral/andrógino y contraste público/privado. Es una capa para personajes y escenas concretas, no la dirección visual global.
 
+## Criterio de uso
+
+- [[Criterio de referencias]] — qué se adopta y qué se descarta de cada referencia.
+
 ## Assets y licencias
 
-| Asset | Fuente | Licencia | Usado en |
-|---|---|---|---|
-| `TODO` | `TODO` | `TODO` | `TODO` |
-
-> [!warning]
-> Anota siempre la licencia y la fuente de cada asset, tanto si el repo se publica como si no.
+Cuando exista un asset, se anota aquí su fuente, licencia y uso. No hay manifiesto ni tabla vacía.
 
 ## Inspiración
 
-- `TODO: obras, imágenes, música o textos que definan el tono.`
+Pendiente de definir con la premisa. Las obras del dossier se usan como lente temática, no como argumento.
 
 ## Notas
 
-`TODO`
+- El dossier de referencias es análisis externo, no canon. Su propuesta de misterio urbano y siete noches no es la dirección actual.
+- Si se guarda una imagen de referencia, va en `06_Referencias/Adjuntos/` y se anota su fuente.

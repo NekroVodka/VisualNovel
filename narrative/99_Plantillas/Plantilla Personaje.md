@@ -1,10 +1,6 @@
----
-tipo: personaje
-estado: borrador
-rol: 
----
-
 # {{title}}
+
+**Estado:** borrador
 
 ## Identidad
 

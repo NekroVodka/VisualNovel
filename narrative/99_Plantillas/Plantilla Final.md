@@ -1,11 +1,8 @@
----
-tipo: final
-estado: pendiente
-tono: 
-ink: ""
----
-
 # {{title}}
+
+**Estado:** pendiente
+
+**Nodo ink:**
 
 ## Condición
 

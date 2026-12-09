@@ -1,12 +1,10 @@
----
-tipo: decision
-estado: pendiente
-ruta: comun
-personajes: []
-ink: "main.ink#decision"
----
-
 # Decisión principal
+
+**Estado:** pendiente
+
+**Ruta:** común
+
+**Nodo ink:** main.ink#decision
 
 ## Pregunta
 

@@ -1,10 +1,6 @@
----
-tipo: referencia
-estado: activo
-actualizado: 2026-12-09
----
-
 # Visual Kei
+
+**Estado:** activo
 
 > [!info] Ficha
 > **Qué es:** movimiento estético y cultural japonés surgido a finales de la década de 1980.
