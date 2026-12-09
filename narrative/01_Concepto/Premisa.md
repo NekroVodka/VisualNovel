@@ -39,11 +39,7 @@ La dirección visual de referencia es [[Referencia visual - HOPE LEFT ME]]: atm�
 
 ## Finales previstos
 
-| Final | Idea | Tono |
-|---|---|---|
-| A | `TODO` | `TODO` |
-| B | `TODO` | `TODO` |
-| C | `TODO` | `TODO` |
+Pendiente de decidir con la premisa. No se fija un número de finales ni un final provisional.
 
 ## Checklist
 

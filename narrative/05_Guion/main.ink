@@ -4,6 +4,7 @@
 // La historia real se escribe en la rama `story`.
 // Este archivo solo define la estructura mínima para validar
 // el flujo: inicio -> decisión -> rutas -> finales.
+// Los nodos A/B/C son de prueba; no fijan el número de finales.
 //
 // Ojo: inkjs descarta el texto visible de las líneas que
 // empiezan por TODO en mayúsculas. Usar "Pendiente —" o

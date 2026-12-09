@@ -2,6 +2,9 @@
 
 **Estado:** activo
 
+> [!note] Scaffold
+> Las filas de final A/B/C corresponden al esqueleto técnico de `main.ink`. No son finales de la historia; se sustituirán cuando la premisa defina los reales.
+
 | Escena | Tipo | Estado | Nodo ink | Notas |
 |---|---|---|---|---|
 | [[01_Inicio]] | Inicio | Pendiente | `inicio` | Por escribir |
