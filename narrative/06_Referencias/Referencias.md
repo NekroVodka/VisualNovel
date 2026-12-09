@@ -28,6 +28,10 @@ actualizado: 2026-12-02
 > [!note]
 > La referencia marca **sensación**, no contenido. No se copian assets, personajes, historia, música ni layouts.
 
+## Estética e identidad
+
+- [[Visual Kei]] — movimiento estético japonés: identidad como representación, maquillaje, vestuario teatral/andrógino y contraste público/privado. Es una capa para personajes y escenas concretas, no la dirección visual global.
+
 ## Assets y licencias
 
 | Asset | Fuente | Licencia | Usado en |

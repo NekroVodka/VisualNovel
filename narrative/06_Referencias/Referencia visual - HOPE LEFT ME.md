@@ -63,6 +63,10 @@ La sala 3D con varios personajes debe compartir la misma paleta, iluminación y 
 - Mantener la cámara fija y encuadres de visual novel.
 - Reducir el detalle a siluetas y volúmenes, no a realismo.
 
+## Referencias relacionadas
+
+- [[Visual Kei]] — capa de identidad y representación para personajes concretos. Aporta teatralidad, maquillaje y contraste público/privado; no sustituye la paleta fría ni el grano/VHS.
+
 ## Preguntas para el autor
 
 - `P-016` ¿Qué parte de esta referencia quieres conservar: paleta, VHS, tipografía, ritmo, todas?
